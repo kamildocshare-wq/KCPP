@@ -53,7 +53,7 @@ class Trojkat : public Figura{
             return a*h/2;
         }
         double obwod(){
-            return 2*a + 2*b;
+            return a+b+c;
         }
 };
 class Okrag : public Figura{
